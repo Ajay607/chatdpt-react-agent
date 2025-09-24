@@ -1,0 +1,29 @@
+{
+  "name": "chatdpt-react-agent",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ajay607/chatdpt-react-agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ajay607/chatdpt-react-agent/issues"
+  },
+  "homepage": "https://github.com/Ajay607/chatdpt-react-agent#readme",
+  "description": "",
+  "dependencies": {
+    "@langchain/core": "^0.3.77",
+    "@langchain/groq": "^0.2.4",
+    "@langchain/langgraph": "^0.4.9",
+    "@langchain/tavily": "^0.1.5",
+    "dotenv": "^17.2.2",
+    "zod": "^3.25.76"
+  }
+}
